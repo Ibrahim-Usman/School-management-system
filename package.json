@@ -1,0 +1,15 @@
+{
+  "name": "school-management-system",
+  "version": "1.0.0",
+  "description": "Modern School Management System",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "start": "npm start --workspaces"
+  }
+}
